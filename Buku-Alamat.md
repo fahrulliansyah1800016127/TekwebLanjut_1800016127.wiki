@@ -24,7 +24,7 @@ Memasang beberapa komponen UI kedalam aplikasi dengan langkah berikut ini:
 Buka file app.module.ts dan import modul maerial desain seperti pada kode program berikut:
 
 
-![image](https://user-images.githubusercontent.com/62322596/79362244-8d2fb480-7f70-11ea-97a5-878e92e87519.png)
+![image](https://user-images.githubusercontent.com/62322596/79362471-d8e25e00-7f70-11ea-8760-68268b51a24c.png)
 
 
 
