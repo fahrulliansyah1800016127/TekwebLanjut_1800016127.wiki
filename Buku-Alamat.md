@@ -86,6 +86,12 @@ Tuliskan perintah **ng build --base-href ./** pada cmd dan perintah tersebut aka
 
 ## Aplikasi Angular yang berhasil didistribusikan dalam web.
 ![image](https://user-images.githubusercontent.com/62322596/79485168-f7168f80-803e-11ea-84c2-bb72c4234262.png)
+![image](https://user-images.githubusercontent.com/62322596/79486078-5f19a580-8040-11ea-87a8-630a2130e0a5.png)
+![image](https://user-images.githubusercontent.com/62322596/79485675-d1d65100-803f-11ea-9d5e-5f796e1ed379.png)
+![image](https://user-images.githubusercontent.com/62322596/79485756-f3cfd380-803f-11ea-8c93-5bf64d16f8bf.png)
+![image](https://user-images.githubusercontent.com/62322596/79485788-fe8a6880-803f-11ea-99bd-1a4965a68da9.png)
+![image](https://user-images.githubusercontent.com/62322596/79485820-0944fd80-8040-11ea-84e8-e5c4ec6938a2.png)
+![image](https://user-images.githubusercontent.com/62322596/79486263-a56f0480-8040-11ea-8e38-38286583e42b.png)
 
 
 
